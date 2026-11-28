@@ -378,6 +378,7 @@ We have not run them and CI does not test them - each port checks itself against
 | Port | Hardware | Covers | Maintainer |
 |---|---|---|---|
 | [Ascend](https://github.com/dahai80/latent-sparse-attention/tree/latent-sparse-attention-ascend) | Huawei Ascend 950DT, triton-ascend on CANN 9.2.1, for vLLM-Ascend | The Triton kernels | [dahai80](https://github.com/dahai80) |
+| [MLX](https://github.com/dahai80/fusion-lsa) | Apple Silicon, MLX on Metal | The selection logic, ported from `lsa.core.reference` | [dahai80](https://github.com/dahai80) |
 
 On triton-ascend, `top_keys` returns wrong keys past 512 rows a call, so a port calls it on slices of at most 512 rows - see its docstring.
 
